@@ -1,9 +1,9 @@
 <?php
 
-
-namespace Weez\Zpl\Constant;
+namespace Weez\Zpl\Tests\Constant;
 
 use PHPUnit\Framework\TestCase;
+use Weez\Zpl\Constant\ZebraFont;
 
 /**
  * Description of ZebraFont
@@ -13,10 +13,9 @@ use PHPUnit\Framework\TestCase;
 class ZebraFontTest extends TestCase
 {
 
-    public function testConstante()
+    public function testConstante(): void
     {
         // Assert
         $this->assertEquals(0, ZebraFont::ZEBRA_ZERO);
     }
-
 }

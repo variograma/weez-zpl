@@ -1,33 +1,38 @@
 <?php
 
-
 namespace Weez\Zpl\Constant;
 
 /**
  *
  * @author teddy
  */
-class ZebraRotation {
+class ZebraRotation
+{
 
-    const NORMAL           = "N";
-    const ROTATE_90        = "R";
-    const INVERTED         = "I";
-    const READ_FROM_BOTTOM = "B";
+    public const NORMAL = "N";
+    public const ROTATE_90 = "R";
+    public const INVERTED = "I";
+    public const READ_FROM_BOTTOM = "B";
 
+    /**
+     * @var string
+     */
     private $letter;
+
     /**
      *
      * @param string $letter
      */
-    public function __construct($letter) {
+    public function __construct($letter)
+    {
         $this->letter = $letter;
     }
 
     /**
      * @return string
      */
-    public function getLetter() {
+    public function getLetter()
+    {
         return $this->letter;
     }
-
 }

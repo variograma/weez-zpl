@@ -1,25 +1,32 @@
 {
-    "name": "variograma/weez-zpl",
-    "description": "Project weez-zpl, forked from teddy-dubal/weez-zpl",
+    "name": "gblix/weez-zpl",
+    "description": "Project weez-zpl, forked from teddy-dubal/weez-zpl. This one is focused on its maintenance.",
     "authors": [
         {
-            "name": "Teddy Dona",
-            "email": "teddy.dona@gmail.com"
+            "name": "Stephan de Souza",
+            "email": "stephan@gblix.net"
         }
     ],
     "require": {
-        "robgridley/zebra": "^1.0"
+        "php": "^8.3",
+        "robgridley/zebra": "^2.0"
     },
     "require-dev": {
-        "fzaninotto/faker": "* v1.6.0",
-        "mockery/mockery": "^0.9.5",
-        "phpunit/phpunit": "^5.4",
-        "phpspec/phpspec": "^2.5"
+        "phpstan/phpstan": "^1.10",
+        "phpunit/phpunit": "^11.0",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "suggest": {
+        "ext-gd": "For image processing"
     },
     "autoload": {
         "psr-0": {
-            "tests": "",
-            "Weez": "src/"
+            "Weez\\Zpl\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-0": {
+            "Weez\\Zpl\\Tests\\": "tests"
         }
     }
 }

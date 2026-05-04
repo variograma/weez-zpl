@@ -6,20 +6,23 @@ use Weez\Zpl\Model\ZebraElement;
 
 /**
  * Object use if you want add Zpl Code not supported by this library
- * 
+ *
  */
 class ZebraNativeZpl extends ZebraElement
 {
 
+    /**
+     * @var string
+     */
     private $zplCode;
+
     /**
      *
      * @param string $zplCode
      */
     public function __construct($zplCode)
     {
-        $this->zplCode            = $zplCode;
-        $this->defaultDrawGraphic = false;
+        $this->zplCode = $zplCode;
     }
 
     /**
@@ -30,5 +33,4 @@ class ZebraNativeZpl extends ZebraElement
     {
         return $this->zplCode;
     }
-
 }

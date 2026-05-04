@@ -1,0 +1,8 @@
+parameters:
+    level: 8
+    phpVersion: 80300
+    paths:
+        - %currentWorkingDirectory%/src
+        - %currentWorkingDirectory%/tests
+    ignoreErrors:
+        - identifier: missingType.iterableValue

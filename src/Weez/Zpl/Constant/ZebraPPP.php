@@ -7,25 +7,31 @@ namespace Weez\Zpl\Constant;
  *
  * @author teddy
  */
-class ZebraPPP {
-    const DPI_203 = 8;
-    const DPI_300 = 12;
-    const DPI_600 = 23.5;
+class ZebraPPP
+{
+    public const DPI_203 = 8;
+    public const DPI_300 = 12;
+    public const DPI_600 = 23.5;
 
+    /**
+     * @var float|int
+     */
     private $dotByMm;
+
     /**
      *
-     * @param float $dotByMm
+     * @param float|int $dotByMm
      */
-    public function __construct($dotByMm) {
+    public function __construct($dotByMm)
+    {
         $this->dotByMm = $dotByMm;
     }
 
     /**
-     * @return float
+     * @return float|int
      */
-    public function getDotByMm() {
+    public function getDotByMm()
+    {
         return $this->dotByMm;
     }
-
 }
