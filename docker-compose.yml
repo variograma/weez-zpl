@@ -1,0 +1,6 @@
+services:
+  tests:
+    build: .
+    volumes:
+      - .:/app
+    command: sh run-tests.sh

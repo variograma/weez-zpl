@@ -3,10 +3,10 @@
          xsi:noNamespaceSchemaLocation="./vendor/phpunit/phpunit/phpunit.xsd"
          bootstrap="vendor/autoload.php"
          colors="true"
+         failOnDeprecation="true"
 >
     <php>
         <ini name="error_reporting" value="-1" />
-
     </php>
 
     <testsuites>
@@ -15,9 +15,9 @@
         </testsuite>
     </testsuites>
 
-    <coverage>
+    <source>
         <include>
             <directory suffix=".php">src/Weez/Zpl</directory>
         </include>
-    </coverage>
+    </source>
 </phpunit>

@@ -1,0 +1,5 @@
+.git
+vendor
+.idea
+.phpcs-cache
+.phpunit.result.cache

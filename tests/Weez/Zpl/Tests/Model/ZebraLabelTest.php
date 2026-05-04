@@ -2,7 +2,6 @@
 
 namespace Weez\Zpl\Tests\Model;
 
-use Faker\Factory;
 use PHPUnit\Framework\TestCase;
 use Weez\Zpl\Constant\ZebraFont;
 use Weez\Zpl\Model\Element\ZebraBarCode39;
@@ -41,8 +40,7 @@ class ZebraLabelTest extends TestCase
     public function testZebraLabelFeatures(): void
     {
 
-        $faker = Factory::create();
-        $fakerImage = $faker->image(null, 150, 150, 'transport', true);
+        $fakerImage = __DIR__ . '/../../../../tesfiles/test.jpg';
         //Init Label
         $zebraLabel = new ZebraLabel(); //8x3 = 608x1624
         //$zebraLabel->setZebraPrintMode(new ZebraPrintMode(ZebraPrintMode::CUTTER));

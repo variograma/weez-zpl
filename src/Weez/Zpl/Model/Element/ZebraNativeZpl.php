@@ -17,18 +17,12 @@ class ZebraNativeZpl extends ZebraElement
     private $zplCode;
 
     /**
-     * @var bool
-     */
-    private $defaultDrawGraphic;
-
-    /**
      *
      * @param string $zplCode
      */
     public function __construct($zplCode)
     {
         $this->zplCode = $zplCode;
-        $this->defaultDrawGraphic = false;
     }
 
     /**
